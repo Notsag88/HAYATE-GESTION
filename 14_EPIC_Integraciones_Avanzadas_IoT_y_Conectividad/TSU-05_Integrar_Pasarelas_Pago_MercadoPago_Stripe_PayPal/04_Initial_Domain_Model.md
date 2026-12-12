@@ -1,0 +1,54 @@
+# TSU-05 — Initial Domain Model
+
+> **Proyecto:** HAYATE (疾風)  
+> **EPIC:** 14_EPIC_Integraciones_Avanzadas_IoT_y_Conectividad  
+> **Caso de Uso:** TSU-05_Integrar_Pasarelas_Pago_MercadoPago_Stripe_PayPal  
+> **Tipo de Artefacto:** Modelo de Dominio Inicial  
+> **Autor:** Gastón Ruiz  
+> **Versión:** 1.0  
+> **Fecha:** 2026-12-08  
+> **Estado:** 📝 Borrador Inicial  
+
+---
+
+## 📋 Descripción
+
+Modelo de dominio específico para este caso de uso (refinamiento del modelo del EPIC).
+
+---
+
+## 🎯 Propósito del Artefacto
+
+<!-- Explicar qué objetivo cumple este artefacto específico -->
+
+---
+
+## 📝 Contenido Detallado
+
+<!-- TODO: Completar con el contenido específico del artefacto -->
+
+---
+
+## 🔗 Referencias Cruzadas
+
+<!-- Vincular con otros documentos del EPIC o UCs relacionados -->
+
+---
+
+## 📎 Anexos
+
+<!-- Diagramas, tablas, ejemplos complementarios -->
+
+---
+
+## 📝 Historial de Cambios
+
+| Versión | Fecha | Autor | Descripción |
+|---------|-------|-------|-------------|
+| 1.0 | 2026-12-08 | Gastón Ruiz | Creación inicial del artefacto |
+
+---
+
+<div align="center">
+<i>Artefacto perteneciente al proyecto HAYATE (疾風) — Nivel: Premium Enterprise</i>
+</div>

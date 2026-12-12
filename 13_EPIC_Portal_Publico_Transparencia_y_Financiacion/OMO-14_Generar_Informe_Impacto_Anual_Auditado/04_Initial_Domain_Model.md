@@ -1,0 +1,54 @@
+# OMO-14 — Initial Domain Model
+
+> **Proyecto:** HAYATE (疾風)  
+> **EPIC:** 13_EPIC_Portal_Publico_Transparencia_y_Financiacion  
+> **Caso de Uso:** OMO-14_Generar_Informe_Impacto_Anual_Auditado  
+> **Tipo de Artefacto:** Modelo de Dominio Inicial  
+> **Autor:** Gastón Ruiz  
+> **Versión:** 1.0  
+> **Fecha:** 2026-12-08  
+> **Estado:** 📝 Borrador Inicial  
+
+---
+
+## 📋 Descripción
+
+Modelo de dominio específico para este caso de uso (refinamiento del modelo del EPIC).
+
+---
+
+## 🎯 Propósito del Artefacto
+
+<!-- Explicar qué objetivo cumple este artefacto específico -->
+
+---
+
+## 📝 Contenido Detallado
+
+<!-- TODO: Completar con el contenido específico del artefacto -->
+
+---
+
+## 🔗 Referencias Cruzadas
+
+<!-- Vincular con otros documentos del EPIC o UCs relacionados -->
+
+---
+
+## 📎 Anexos
+
+<!-- Diagramas, tablas, ejemplos complementarios -->
+
+---
+
+## 📝 Historial de Cambios
+
+| Versión | Fecha | Autor | Descripción |
+|---------|-------|-------|-------------|
+| 1.0 | 2026-12-08 | Gastón Ruiz | Creación inicial del artefacto |
+
+---
+
+<div align="center">
+<i>Artefacto perteneciente al proyecto HAYATE (疾風) — Nivel: Premium Enterprise</i>
+</div>
